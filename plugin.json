@@ -1,0 +1,13 @@
+{
+  "name": "q1-research-foundry",
+  "displayName": "Q1 Research Foundry",
+  "version": "2.0.0",
+  "description": "Domain-general Q1 research-to-publication foundry: 8-wave swarm orchestration, fail-closed research coding & SOTA/VoR harnesses, dual-gate QPU hardware validation, 1:1 programmatic vector figures, SOTA-corpus Master writing, blind Gate 4/5 & cold 3-referee Gate 6 audits, forensic reviewer closure, and portal/IP-safe packaging.",
+  "logo": "assets/logo.svg",
+  "author": "Sourodeep Kundu",
+  "suggestedPrompts": [
+    "Orchestrate an 8-wave Q1 research-to-publication swarm with pre-code contract checks, blind Gate 4/5 verification, and cold 3-referee Gate 6 review",
+    "Audit this manuscript end-to-end: empirical SOTA corpus profile, VoR BibTeX check, first-reader audit, clean-room LaTeX build, and cold Gate 6 referee teardown",
+    "Package our verified Master manuscript into a portal-ready submission bundle (flat Overleaf ZIP, audited DOCX, 300-DPI figures, results-only public repo) and 2-page IP-safe faculty pitch"
+  ]
+}
